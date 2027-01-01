@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rankora-36zmvt2i4-taha-8b59.vercel.app/sitemap.xml
+Sitemap: https://rankoraus.vercel.app/sitemap.xml
