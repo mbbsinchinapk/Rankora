@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#090b18"/>
+  <circle cx="970" cy="315" r="230" fill="#7465ed" opacity=".16"/>
+  <rect x="95" y="95" width="96" height="96" rx="24" fill="#7b68ed"/>
+  <text x="143" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="70" font-weight="700" fill="#ffffff">K</text>
+  <text x="220" y="155" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">KN SEO</text>
+  <text x="95" y="330" font-family="Arial, sans-serif" font-size="74" font-weight="700" fill="#ffffff">Be the answer.</text>
+  <text x="95" y="420" font-family="Arial, sans-serif" font-size="74" font-weight="700" fill="#a99aff">Own the search.</text>
+  <text x="95" y="500" font-family="Arial, sans-serif" font-size="28" fill="#a8aec6">SEO and AI Search Growth Agency</text>
+</svg>

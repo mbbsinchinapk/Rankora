@@ -5,19 +5,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b18">
+  <script>document.documentElement.classList.add("js");</script>
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237b68ed'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='32' font-weight='700' fill='white'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
 
   <title>KN SEO | SEO &amp; AI Search Growth Agency</title>
   <meta name="description" content="Build lasting search visibility with KN SEO. Explore technical SEO, content strategy, link building and AI search optimization designed for sustainable organic growth.">
-  <meta name="robots" content="index,follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://rankoraus.vercel.app/">
 
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="KN SEO">
   <meta property="og:title" content="KN SEO | SEO &amp; AI Search Growth Agency">
   <meta property="og:description" content="Turn search visibility into sustainable business growth with SEO and AI search optimization.">
   <meta property="og:url" content="https://rankoraus.vercel.app/">
+  <meta property="og:image" content="https://rankoraus.vercel.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="KN SEO - SEO and AI Search Growth Agency">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KN SEO | SEO &amp; AI Search Growth Agency">
+  <meta name="twitter:description" content="Turn search visibility into sustainable business growth with SEO and AI search optimization.">
+  <meta name="twitter:image" content="https://rankoraus.vercel.app/og-image.png">
+  <meta name="twitter:image:alt" content="KN SEO - SEO and AI Search Growth Agency">
 
+  <link rel="dns-prefetch" href="//fonts.googleapis.com">
+  <link rel="dns-prefetch" href="//fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
@@ -26,19 +42,53 @@
 
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"ProfessionalService",
-    "name":"KN SEO",
-    "url":"https://rankoraus.vercel.app/",
-    "email":"knseocomany@gmail.com",
-    "description":"SEO, technical optimization, content strategy, link building and AI search optimization services.",
-    "serviceType":["Search Engine Optimization","Technical SEO","Content Strategy","Link Building","Answer Engine Optimization"]
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://rankoraus.vercel.app/#organization",
+        "name": "KN SEO",
+        "url": "https://rankoraus.vercel.app/",
+        "email": "knseocomany@gmail.com",
+        "description": "SEO and AI search growth agency."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://rankoraus.vercel.app/#website",
+        "url": "https://rankoraus.vercel.app/",
+        "name": "KN SEO",
+        "description": "SEO, technical optimization, content strategy, link building and AI search optimization services.",
+        "publisher": { "@id": "https://rankoraus.vercel.app/#organization" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://rankoraus.vercel.app/#business",
+        "name": "KN SEO",
+        "url": "https://rankoraus.vercel.app/",
+        "email": "knseocomany@gmail.com",
+        "description": "Technical SEO, content strategy, link building and AI search optimization services.",
+        "serviceType": ["Search Engine Optimization", "Technical SEO", "Content Strategy", "Link Building", "Answer Engine Optimization"]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://rankoraus.vercel.app/#webpage",
+        "url": "https://rankoraus.vercel.app/",
+        "name": "KN SEO | SEO & AI Search Growth Agency",
+        "description": "Build lasting search visibility with KN SEO.",
+        "isPartOf": { "@id": "https://rankoraus.vercel.app/#website" },
+        "about": { "@id": "https://rankoraus.vercel.app/#business" },
+        "inLanguage": "en"
+      }
+    ]
   }
   </script>
   <meta name="google-site-verification" content="wAkF5W705_mOvvOnkW3WZ4wQsY1Wg8cZOrDaWEE9Nd8" />
 </head>
 
 <body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <div class="scroll-progress" id="scrollProgress"></div>
   <div class="noise" aria-hidden="true"></div>
@@ -49,7 +99,7 @@
       <span class="brand-name">KN SEO<small>SEARCH GROWTH STUDIO</small></span>
     </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-controls="nav" aria-expanded="false">
       <span></span><span></span>
     </button>
 
@@ -62,7 +112,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
 
     <!-- HERO SECTION -->
     <section class="hero section-wrap">
@@ -484,7 +534,7 @@
     }
   </style>
 
-  <script src="script.js"></script>
+  <script src="/script.js" defer></script>
 
 </body>
 </html>
